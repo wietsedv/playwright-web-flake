@@ -37,7 +37,7 @@ let
       stripRoot = false;
       hash =
         {
-          x86_64-linux = "sha256-pcaNqbYfyrcgiDvpZJKSpVzF1byesfwDzJBNk5Srh9Q=";
+          x86_64-linux = "sha256-lRkMpEapC7eRnq+o0PU9jK3HlVUTwuGasOhgQbNCxG4=";
           aarch64-linux = "";
         }
         .${system} or throwSystem;
@@ -79,8 +79,8 @@ let
     stripRoot = false;
     hash =
       {
-        x86_64-darwin = "sha256-vKnZUxIXGl9WRsgK6KV+VMyRBVLRmkcQSJf3HpmkXjU=";
-        aarch64-darwin = "sha256-KVBu5W3+034PE+391pr4DzDbpoO+Ce3xP08tgmdveJM=";
+        x86_64-darwin = "sha256-jybpUg0MrLhkTgqlHbS3N7z2wfCTCV6nhGGIUQc5CCY=";
+        aarch64-darwin = "sha256-okHyrlc1TNC1PRRO7ooibPUEOH+JKGdh+X5NbY+oAv8=";
       }
       .${system} or throwSystem;
   };

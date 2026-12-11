@@ -148,8 +148,8 @@ let
       stripRoot = false;
       hash =
         {
-          x86_64-linux = "sha256-k/US+kNcu52gtDop/T9hFIlWiVZ9qiMAfrvZHHvUwOw=";
-          aarch64-linux = "sha256-ZuWcqYlwUbzN0u2HXy+RrTH5PFAXhn1JWi3nWIt6hwo=";
+          x86_64-linux = "sha256-NXAJ1HGNwcgdZV2+xsjlWbXqbDBP7rDoF4ZVvpmecek=";
+          aarch64-linux = "sha256-5AdVhizNd+wMTvwbGMrC8hf96jHe/DNWlXiJOqKnZIw=";
         }
         .${system} or throwSystem;
     };
