@@ -53,7 +53,7 @@ let
         .${system} or throwSystem;
       hash =
         {
-          x86_64-linux = "sha256-UkDj6U5nbAOSaN0iJ8IvoiiyPoAKSdMZEldeOa72d2U=";
+          x86_64-linux = "sha256-+WvEvuHW0N4mLBj6W4S/aOpHYQKZelA6hAMvm0H5nq8=";
           aarch64-linux = "";
         }
         .${system} or throwSystem;
@@ -126,8 +126,8 @@ let
     stripRoot = false;
     hash =
       {
-        x86_64-darwin = "sha256-73ImbWgyYAnjDk4WL6FFn0BuliENFg5rxnY1Vq/YJFs=";
-        aarch64-darwin = "sha256-xcx9ZtS5GNm1PAFraObhBQEPYykp1y0M2iZlwqgVQoI=";
+        x86_64-darwin = "sha256-W543dUR2KdvJQU17SJkiYFsSAnUqTVajcBf7ZHsxiOA=";
+        aarch64-darwin = "sha256-qNcESJ1pNKZN6/VcS2zl/32yqTN7U1E8cVEm+PR1Kxw=";
       }
       .${system} or throwSystem;
   };

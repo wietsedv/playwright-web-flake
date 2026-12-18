@@ -27,13 +27,13 @@ let
     }
     .${system} or throwSystem;
 
-  version = "1.66.0";
+  version = "1.66.1";
 
   src = fetchFromGitHub {
     owner = "Microsoft";
     repo = "playwright";
     rev = "v${version}";
-    hash = "sha256-4lEoJttmPOK6sva/0Pk1Vaib03ZXYeQEi39yAkma4PE=";
+    hash = "sha256-5cAfF19tW3CgEpExj0CPM2HYC/Mr3eLyknX3bN8c/hQ=";
   };
 
   playwright = buildNpmPackage {
@@ -41,7 +41,7 @@ let
     inherit version src;
 
     sourceRoot = "${src.name}"; # update.sh depends on sourceRoot presence
-    npmDepsHash = "sha256-3Ei3ALFqtD2UNvnXCAJaVXdgMAuoY/M0zEPzCMiWOyI=";
+    npmDepsHash = "sha256-EPtcKJBgD7coBfIIj5GyeayH3dluWa9HkUcm2p2P/0c=";
 
     nativeBuildInputs = [
       cacert
